@@ -24,6 +24,12 @@ hbs-guard status fw-root
 hbs-guard verify
 ```
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/hbs-guard.git"
+```
+
 ## Limits
 
 A ledger file that is rolled back to an old copy cannot know it was rolled back. Keep the ledger on storage with its own monotonic protection (an HSM counter, a transparency log, or write-once storage) and run `audit` regularly as the safety net. The parser checks structure and indices; it does not verify signatures cryptographically.
